@@ -11,6 +11,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0553B1?style=for-the-badge&logo=firebase&logoColor=white)](https://portfolio-c42f2.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talha-iqbal-dev24)
+[![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=5531387794807595815)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talhaiqbal3636@gmail.com)
 
 </div>
@@ -19,7 +20,7 @@
 
 ## 👋 About me
 
-I'm a **Flutter developer** based in Lahore with a Bachelor's in Software Engineering (COMSATS University Islamabad). I recently wrapped up a stint at **TechSwivel LLC**, where I grew from trainee to **Junior Team Lead** on a travel booking app, and I also design, build and publish my own apps on Google Play.
+I'm a **Flutter developer** based in Lahore with a Bachelor's in Software Engineering (COMSATS University Islamabad). I recently wrapped up a stint at **TechSwivel LLC**, where I grew from trainee to **Junior Team Lead** on a travel booking app, and I also design, build and publish my own apps on Google Play under [TeamAppForge](https://play.google.com/store/apps/dev?id=5531387794807595815).
 
 I care about codebases that stay readable as they grow: clear layers, predictable state, and data that works when the network doesn't.
 
@@ -33,7 +34,7 @@ I care about codebases that stay readable as they grow: clear layers, predictabl
   <tr>
     <td width="50%" valign="top">
 
-### 🔗 LinkSaver
+### 🔗 [LinkSaver: Bookmark Organizer](https://play.google.com/store/apps/details?id=com.talhaappforge.link_saver)
 *Solo project · Published on Google Play · 500+ downloads · 5.0 ★*
 
 A link-organizing app: directories, tags, search, filters, an in-app web viewer, and saving links from any app via the share sheet.
@@ -47,8 +48,8 @@ A link-organizing app: directories, tags, search, filters, an in-app web viewer,
   </td>
     <td width="50%" valign="top">
 
-### 🧩 Puzzle Flow
-*Solo project · Android grid-puzzle game*
+### 🧩 [Puzzle Flow: Brain Logic Games](https://play.google.com/store/apps/details?id=com.teamappforge.puzzle_flow)
+*Solo project · Published on Google Play · 5.0 ★ · Android grid-puzzle game*
 
 Four puzzle types with **procedurally generated, solvable levels**, daily and weekly challenges, and streaks.
 
@@ -57,6 +58,21 @@ Four puzzle types with **procedurally generated, solvable levels**, daily and we
 - **12 languages**
 
 `Flutter` `Dart` `Flame` `BLoC` `Hive` `RevenueCat` `Google Play Games`
+
+  </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+
+### 📜 [Manuscriptum: Ancient Texts](https://play.google.com/store/apps/details?id=com.teamappforge.manuscriptum)
+*Published on Google Play · Education · Updated 12/2026*
+
+An archive of thousands of manuscripts from twelve traditions, with the story behind each one: how it was made, its history, a timeline and where it is kept today.
+
+- Zoomable page images with credit and licence for every image, plus a **word-by-word text reader** for many Bible, Quran and Latin Gospel manuscripts
+- Search and filter by century, country, language and material; timeline and world map views
+- Favourites and collections, side-by-side comparison, offline reading, no sign-up needed
+- Ads with a Premium subscription to remove them; app available in **12 languages**
 
   </td>
   </tr>
