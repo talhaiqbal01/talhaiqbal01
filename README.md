@@ -79,7 +79,7 @@ An archive of thousands of manuscripts from twelve traditions, with the story be
   <tr>
     <td colspan="2" valign="top">
 
-### ✈️ VoyagX
+### ✈️ [VoyagX](https://play.google.com/store/apps/details?id=com.techswivel.voyagx)
 *Professional project at TechSwivel LLC · Travel booking app · 05/2025 – 11/2026*
 
 Built screens and features from the ground up in a cross-functional Agile team with front-end and back-end developers. REST integration with **Dio + Retrofit**, **Google Maps** and location services, **BLoC** state management in a structured, scalable codebase. Took on team-lead duties mid-project while still shipping my own features.
